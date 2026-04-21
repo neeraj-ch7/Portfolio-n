@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neeraj Chauhan | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Neeraj Chauhan, Full-Stack Developer and Machine Learning Enthusiast.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar glass">
+        <div class="nav-content">
+            <a href="#" class="logo">NC.</a>
+            <ul class="nav-links">
+                <li><a href="#about">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero fade-in">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Neeraj Chauhan</span></h1>
+                <h2 class="typewriter-container">I build <span id="typewriter"></span><span class="cursor">_</span></h2>
+                <p>A passionate <strong>Full-Stack Developer</strong> & <strong>Machine Learning Enthusiast</strong> pursuing my B.Tech in CS (IoT). <br> From scalable cross-platform apps to intelligent ML pipelines, I turn complex problems into elegant solutions.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about scroll-reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="about-grid" style="grid-template-columns: 1fr;">
+                <div class="skills glass" style="padding: 40px;">
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="margin-bottom: 15px; color: var(--accent);">Languages</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">C/C++</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 30px;">
+                        <h3 style="margin-bottom: 15px; color: var(--accent);">Frameworks & Libraries</h3>
+                        <div class="skill-tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">React Native</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Express.js</span>
+                            <span class="tag">Expo</span>
+                            <span class="tag">LangChain</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">NumPy</span>
+                            <span class="tag">Matplotlib</span>
+                            <span class="tag">Seaborn</span>
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                        <div>
+                            <h3 style="margin-bottom: 15px; color: var(--accent);">Databases</h3>
+                            <div class="skill-tags">
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">SQL</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 style="margin-bottom: 15px; color: var(--accent);">Tools & Platforms</h3>
+                            <div class="skill-tags">
+                                <span class="tag">Git & GitHub</span>
+                                <span class="tag">REST APIs</span>
+                                <span class="tag">AWS</span>
+                                <span class="tag">Linux/Unix</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 style="margin-bottom: 15px; color: var(--accent);">Core Concepts</h3>
+                            <div class="skill-tags">
+                                <span class="tag">Data Structures & Algo</span>
+                                <span class="tag">OOP</span>
+                                <span class="tag">Machine/Deep Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects scroll-reveal">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- FitTrack Project -->
+                <article class="project-card glass">
+                    <div class="project-image-container">
+                        <div class="fittrack-showcase">
+                            <div class="mockup-img" style="background:#ff6b00;color:white;width:30%;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:0.75rem;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,0.5);">Auth</div>
+                            <div class="mockup-img" style="background:#121212;color:#ff6b00;width:30%;border-radius:12px;border:1px solid #333;display:flex;align-items:center;justify-content:center;text-align:center;font-size:0.75rem;font-weight:bold;">Live Map</div>
+                            <div class="mockup-img" style="background:#1e1e1e;color:#8b5cf6;width:30%;border-radius:12px;border:1px solid #444;display:flex;align-items:center;justify-content:center;text-align:center;font-size:0.75rem;font-weight:bold;">Territory</div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FitTrack <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: normal; margin-left: 10px;">(In Progress)</span></h3>
+                        <p>A cross-platform fitness mobile application utilizing React Native and Expo Router. It features a responsive UI for logging workouts and tracking progress, backed by a scalable Node.js/Express architecture and MongoDB/Firebase data management.</p>
+                        <div class="project-tech">
+                            <span class="tech">React Native</span>
+                            <span class="tech">Node.js</span>
+                            <span class="tech">MongoDB</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-outline">Code / Live Demo</a>
+                    </div>
+                </article>
+
+                <!-- PM Internship Portal Project -->
+                <article class="project-card glass">
+                    <div class="project-image-container" style="background: linear-gradient(135deg, #4f46e5, #7c3aed); min-height: 200px; display: flex; align-items: center; justify-content: center; color: #fff;">
+                        <span style="font-size: 1.5rem; font-weight: 800; letter-spacing: 2px;">SIH 2025 PORTAL</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>PM Internship Portal</h3>
+                        <p>A full-stack internship portal built for Smart India Hackathon. Features a modern React/Tailwind frontend, RESTful Node.js APIs, and integrates AI-powered smart recommendations using LangChain and Google Gemini API.</p>
+                        <div class="project-tech">
+                            <span class="tech">React.js</span>
+                            <span class="tech">Express</span>
+                            <span class="tech">LangChain</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-outline">Code / Live Demo</a>
+                    </div>
+                </article>
+
+                <!-- Bank Churn Predictor Project -->
+                <article class="project-card glass">
+                    <div class="project-image-container" style="background: linear-gradient(45deg, #1f2937, #374151); min-height: 200px; display: flex; align-items: center; justify-content: center; color: #10b981; font-size: 1.5rem; font-weight: bold; letter-spacing: 1px;">
+                        ML CHURN PIPELINE
+                    </div>
+                    <div class="project-info">
+                        <h3>Bank Customer Churn Predictor</h3>
+                        <p>An end-to-end classification pipeline to predict customer churn. Involved deep EDA with Seaborn, performance modeling with Scikit-learn, and experiments using TensorFlow deep learning architectures for high accuracy.</p>
+                        <div class="project-tech">
+                            <span class="tech">Python</span>
+                            <span class="tech">TensorFlow</span>
+                            <span class="tech">Scikit-learn</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-outline">Code / Live Demo</a>
+                    </div>
+                </article>
+
+                 <!-- Arogya -->
+                  <article class="project-card glass">
+                        <div class="project-image-container" style="background: linear-gradient(45deg, #065f46, #10b981); min-height: 200px; display: flex; align-items: center; justify-content: center; color: #ecfdf5; font-size: 1.5rem; font-weight: bold; letter-spacing: 1px;">
+                              AROGYA
+                         </div>
+                         <div class="project-info">
+                         <h3>Arogya - Smart Healthcare Platform</h3>
+                         <p>A web-based healthcare solution designed to assist users with basic medical guidance, symptom checking, and health tracking. Integrated intelligent logic for suggesting possible conditions and improving accessibility to healthcare resources.</p>
+                        <div class="project-tech">
+                            <span class="tech">HTML</span>
+                            <span class="tech">CSS</span>
+                            <span class="tech">JavaScript</span>
+                            <span class="tech">Machine Learning</span>
+                        </div>
+                        <a href="#" class="btn btn-sm btn-outline">Code / Live Demo</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="education" class="education scroll-reveal">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech – Computer Science (IoT)</h3>
+                        <h4 class="highlight">Shri Ramswaroop Memorial University, Barabanki</h4>
+                        <p class="date">2023 - 2027 | CGPA: 6.63</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Class XII – UP Board (PCM)</h3>
+                        <h4 class="highlight">King George Inter College, Lucknow</h4>
+                        <p class="date">2023 | 68.2%</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Class X – UP Board</h3>
+                        <h4 class="highlight">Florence Nightingale Academy, Lucknow</h4>
+                        <p class="date">2021 | 84.16%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="about scroll-reveal">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="about-grid" style="grid-template-columns: 1fr;">
+                <div class="glass" style="padding: 40px;">
+                    <h3 style="margin-bottom: 20px; color: var(--text-main);">Honors & Activities</h3>
+                    <ul style="list-style-position: inside; color: var(--text-muted); line-height: 2;">
+                        <li><strong class="highlight">Smart India Hackathon (SIH) 2025:</strong> Participated in the national-level tech challenge requiring innovative problem-solving and rapid full-stack development.</li>
+                        <li><strong class="highlight">Team Lead – Codex University Competition:</strong> Led a team under time pressure, coordinating technical tasks and demonstrating leadership.</li>
+                        <li><strong class="highlight">Contributor – SWOC 2024:</strong> Participated in Script Winter of Code, strengthening collaborative coding and version control skills.</li>
+                        <li><strong class="highlight">Active Competitive Programmer:</strong> Regularly solving Data Structures & Algorithms problems on LeetCode.</li>
+                         <li><strong class="highlight">Team Lead – CodeRush2.O Multi University Competition:</strong>Participated in the city level tech challenge requiring innovative problem-solving and rapid full-stack development.</li>
+                    </ul>
+                    
+                    <hr style="border: 0; height: 1px; background: var(--glass-border); margin: 30px 0;">
+                    
+                    <h3 style="margin-bottom: 20px; color: var(--text-main);">Certifications</h3>
+                    <ul style="list-style-position: inside; color: var(--text-muted); line-height: 2;">
+                         <li>Tata - GenAI Powered Data Analytics Job Simulation</li>
+                        <li>AWS APAC Solutions Architecture Job Simulation</li>
+                        <li>L&T EduTech – Python Programming and Web Development</li>
+                        <li>Microsoft Copilot – Streamlining Your Work</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact scroll-reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container glass">
+                <div style="text-align: center; margin-bottom: 40px; color: var(--text-muted);">
+                    <p style="font-size: 1.1rem; margin-bottom: 20px;">I'm currently looking for new opportunities and collaborations.</p>
+                    <div style="display: flex; flex-direction: column; gap: 10px; font-weight: 500;">
+                        <a href="mailto:ncs7704@gmail.com" style="color: var(--accent); text-decoration: none;">✉️ ncs7704@gmail.com</a>
+                        <a href="tel:+917704870486" style="color: var(--accent); text-decoration: none;">📞 +91-7704870486</a>
+                        <span>📍 Lucknow, Uttar Pradesh, India</span>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message Sent!');">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="logo">NC.</a>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon">GH</a>
+                <a href="https://linkedin.com/in/neeraj-ch7" target="_blank" rel="noopener noreferrer" class="social-icon">LI</a>
+            </div>
+            <p>&copy; <span id="year"></span> Neeraj Chauhan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
